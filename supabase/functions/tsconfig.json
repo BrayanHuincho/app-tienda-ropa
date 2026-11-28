@@ -1,0 +1,4 @@
+{
+  "//": "Las Edge Functions son Deno. Este archivo solo evita que herramientas de Node las mezclen con la app; cada index.ts lleva // @ts-nocheck para el tsc de Expo.",
+  "compilerOptions": { "noEmit": true, "allowJs": true, "skipLibCheck": true }
+}
