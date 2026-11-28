@@ -27,6 +27,8 @@ Base de app móvil para tiendas de ropa, hecha con Expo y React Native: catálog
 
 ## Capturas
 
+<p align="center"><img src="docs/screenshots/00-productos.jpg" width="300" alt="Productos"/></p>
+
 | Inicio | Categorías | Descubre |
 |:---:|:---:|:---:|
 | ![Inicio](docs/screenshots/01-inicio.jpg) | ![Categorías](docs/screenshots/02-categorias.jpg) | ![Descubre](docs/screenshots/03-descubre.jpg) |
